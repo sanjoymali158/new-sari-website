@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Saash Luxe - Premium Womens Ethnic Fashion",
+  "description": "A fully premium luxury women\u0027s ethnic fashion ecommerce boutique featuring timeless kurtis, festive wear, and modern ethnic co-ord sets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
